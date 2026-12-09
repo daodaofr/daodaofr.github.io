@@ -82,4 +82,4 @@ My research interests include:
 - 🧊 **3D Representation** —  3D face/body reconstruction, Gaussian splatting
 - 🎨 **AIGC** — generative models, digital humans
 
-> I have launched [FutureForm Robotics](www.futureformrobotics.com), focusing on AI-native bionic face generation engine. We have full-time and intern positions. Welcome to collaborate with us. 
+> I have launched [FutureForm Robotics](https://futureformrobotics.com), focusing on AI-native bionic face generation engine. We have full-time and intern positions. Welcome to collaborate with us. 
