@@ -55,6 +55,18 @@ We have a **light stage** and a **motion/volume capture device**, several **huma
     </div>
 </div>
 
+<div class="row mt-3">
+    <div class="col-sm mt-3 mt-md-0">
+        <video class="img-fluid rounded z-depth-1" style="width: 100%;" controls autoplay muted loop playsinline preload="metadata">
+            <source src="{{ '/assets/img/face1.mp4' | relative_url }}" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+</div>
+<div class="caption">
+    Bionic humanoid face demonstration.
+</div>
+
 ### 📢 Opening Positions
 
 **We are looking for post-doc researchers, collaborating with Professor Xiaokang Yang!**
@@ -69,3 +81,5 @@ My research interests include:
 - 🤖 **Embodied AI** — humanoid head modeling, human-robot interaction
 - 🧊 **3D Representation** —  3D face/body reconstruction, Gaussian splatting
 - 🎨 **AIGC** — generative models, digital humans
+
+> （注：部分内容由豆包 AI 生成）
